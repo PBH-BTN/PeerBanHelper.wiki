@@ -47,7 +47,7 @@ PBH 使用 JSON 规则引擎来解析规则。
 
 ### 自定返回类型
 
-PBH 的 JSON 规则引擎提供了两个字段，分别是 `hit` 和 `miss`。默认情况下它们分别为 `TRUE` 和 `NO_ACTION`，下面是一个示例：
+PBH 的 JSON 规则引擎提供了两个字段，分别是 `hit` 和 `miss`。默认情况下它们分别为 `TRUE` 和 `DEFAULT`，下面是一个示例：
 
 ```json
 {"method":"CONTAINS","content":"XunLei 0.0.1.9","hit": "FALSE"}
