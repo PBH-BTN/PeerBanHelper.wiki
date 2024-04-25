@@ -4,7 +4,7 @@
 
 ```shell
 sudo apt-get update
-sudo apt-get install openjdk-17-jdk-headless screen -y
+sudo apt-get install openjdk-17-jdk-headless -y
 ```
 
 验证安装是否成功：
