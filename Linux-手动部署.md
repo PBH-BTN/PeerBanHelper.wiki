@@ -22,4 +22,8 @@ OpenJDK 64-Bit Server VM (build 17.0.10+7-Debian-1deb12u1, mixed mode, sharing)
 ```
 
 访问 [PBH最新版版本发布页](https://github.com/PBH-BTN/PeerBanHelper/releases/latest)，向下滚动，下载 JAR 文件。  
-使用命令 `java -jar -Xmx256M -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名` 即可启动 PBH。
+使用命令来启动 PBH：
+```shell
+java -jar -Xmx256M -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名
+```
+即可启动 PBH。
