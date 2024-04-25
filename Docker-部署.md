@@ -2,7 +2,8 @@ Docker 部署是 PeerBanHelper 推荐的部署方式。
 
 ## 获取版本标签
 
-首先访问 [PBH最新版版本发布页](https://github.com/PBH-BTN/PeerBanHelper/releases/latest)，向下滚动，找到如图所示的 “Docker 用户” 章节，并复制镜像标签备用。
+首先访问 [PBH最新版版本发布页](https://github.com/PBH-BTN/PeerBanHelper/releases/latest)，向下滚动，找到如图所示的 “Docker 用户” 章节，并复制镜像标签备用。  
+**不要拉取 latest 镜像，你可能会得到一个远古/开发版本，出问题将无法获得支持。**
 
 ![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/06c4d9be-31a8-4873-9e1a-adf44e4f81e8)
 
