@@ -1,4 +1,4 @@
-## Debian
+## Debian/Ubuntu/Arch Linux
 
 使用 apt 工具安装 OpenJDK 17 或更高版本：
 
