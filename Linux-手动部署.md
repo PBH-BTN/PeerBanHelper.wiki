@@ -26,4 +26,4 @@ OpenJDK 64-Bit Server VM (build 17.0.10+7-Debian-1deb12u1, mixed mode, sharing)
 ```shell
 java -jar -Xmx256M -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名
 ```
-即可启动 PBH。
+即可启动 PBH。如需后台/开机运行，请自行配置 systemd 系统服务。
