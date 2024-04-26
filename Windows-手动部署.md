@@ -1,0 +1,24 @@
+## 使用懒人包部署
+
+首先访问 [PBH最新版版本发布页](https://github.com/PBH-BTN/PeerBanHelper/releases/latest)，向下滚动，找到如图所示的 Windows 程序包，并下载解压缩。
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/3e5d288d-785a-4aa3-88be-8ad4cc21a693)
+
+双击 `以 GUI 模式启动.bat` 即可启动 PeerBanHelper。
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/c1751b42-8fc5-4d38-aca2-4851a4ba0605)
+
+## 设置开机启动
+
+首先给启动脚本创建一个桌面快捷方式。
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/f90158c5-5411-4974-9c4f-3f338323549b)
+
+然后按下 `Win+R` 键，打开运行窗口。输入 `shell:startup` 并点击确定按钮，打开开机启动文件夹。
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/f481f39e-f908-4c97-a74a-dcb47ef4aec0)
+
+将刚刚创建的快捷方式放入开机启动文件夹，开机启动就配置完成了。
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/0be7680c-f201-478d-8a5b-1ddc9e6b1ae6)
+
