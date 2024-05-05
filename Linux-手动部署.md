@@ -26,4 +26,10 @@ OpenJDK 64-Bit Server VM (build 17.0.10+7-Debian-1deb12u1, mixed mode, sharing)
 ```shell
 java -jar -Xmx256M -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名
 ```
+通常情况下，PBH 会自动探测桌面环境，并在支持的情况下启用 GUI，但在部分设备上，GUI 可能会初始化失败。遇到此类情况，请手动禁用 GUI：
+
+```shell
+java -jar -Xmx256M -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名 nogui
+```
+
 即可启动 PBH。如需后台/开机运行，请自行配置 systemd 系统服务。
