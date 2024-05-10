@@ -6,7 +6,8 @@ Docker 部署是 PeerBanHelper 推荐的部署方式。使用 PBH 提供的示�
 
 ![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/06c4d9be-31a8-4873-9e1a-adf44e4f81e8)
 
-**不要拉取 latest 镜像，你可能会得到一个远古/开发版本，出问题将无法获得支持。**
+**不要拉取 latest 镜像，你可能会得到一个远古/开发版本，出问题将无法获得支持。**  
+**请不要直接拉取 3.2 版本，这只是个例子！**
 
 ## 使用 Docker Compose 部署
 
@@ -23,7 +24,6 @@ services:
     volumes:
       - ./:/app/data
       - /etc/timezone:/etc/timezone:ro
-      - /etc/localtime:/etc/localtime:ro
     ports:
       - "9898:9898"
 ```
