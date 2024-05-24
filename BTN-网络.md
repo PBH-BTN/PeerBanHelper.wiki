@@ -39,4 +39,4 @@ BTN 网络，全称 BitTorrent Threat Network（BT威胁网络），它互联起
 
 ## 隐私安全
 
-请永远记住——只使用您信赖的 BTN 实例。
+请永远记住——只使用您信任的 BTN 实例。
