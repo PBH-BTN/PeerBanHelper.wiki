@@ -1,10 +1,10 @@
 ## Debian/Ubuntu/Kali Linux
 
-使用 apt 工具安装 OpenJDK 17 或更高版本：
+使用 apt 工具安装 OpenJDK 21 或更高版本：
 
 ```shell
 sudo apt-get update
-sudo apt-get install openjdk-17-jdk-headless -y
+sudo apt-get install openjdk-21-jdk-headless -y
 ```
 
 验证安装是否成功：
@@ -16,20 +16,20 @@ java -version
 如果安装成功，则会输出类似下列的版本号：
 
 ```plain
-openjdk version "17.0.10" 2024-01-16
-OpenJDK Runtime Environment (build 17.0.10+7-Debian-1deb12u1)
-OpenJDK 64-Bit Server VM (build 17.0.10+7-Debian-1deb12u1, mixed mode, sharing)
+openjdk version "xx.xx.xxx" 2024-01-16
+OpenJDK Runtime Environment (build xxxxxxx)
+OpenJDK 64-Bit Server VM (build xxxxxxx, mixed mode, sharing)
 ```
 
 访问 [PBH最新版版本发布页](https://github.com/PBH-BTN/PeerBanHelper/releases/latest)，向下滚动，下载 JAR 文件。  
 使用命令来启动 PBH：
 ```shell
-java -jar -Xmx256M -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名
+java -jar -Xmx256M - -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名
 ```
 通常情况下，PBH 会自动探测桌面环境，并在支持的情况下启用 GUI，但在部分设备上，GUI 可能会初始化失败。遇到此类情况，请手动禁用 GUI：
 
 ```shell
-java -jar -Xmx256M -XX:-ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名 nogui
+java -jar -Xmx256M -XX:+UseG1GC -XX:+UseStringDeduplication -XX:+ShrinkHeapInSteps -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dconsole.encoding=UTF-8 -jar 替换这段文字为JAR文件的文件名 nogui
 ```
 
 即可启动 PBH。如需后台/开机运行，请自行配置 systemd 系统服务。
