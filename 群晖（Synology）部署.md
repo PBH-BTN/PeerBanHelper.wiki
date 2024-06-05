@@ -48,3 +48,15 @@ services:
 一路下一步，启动容器。首次启动完成后，配置文件应该会自动生成，配置好配置文件后再次重启 Docker 容器即可使用。
 
 ![image](https://github.com/Ghost-chu/PeerBanHelper/assets/30802565/758356d6-6cd0-42c4-a011-fbf5a66ebebd)
+
+## 如果无法连接 QB/TR
+
+### 原因1：使用了 127.0.0.1
+
+参见 [常见问题-PeerBanHelper 运行在 Docker 里时，下载器 IP 地址怎么填，127.0.0.1 不管用](https://github.com/PBH-BTN/PeerBanHelper#peerbanhelper-%E8%BF%90%E8%A1%8C%E5%9C%A8-docker-%E9%87%8C%E6%97%B6%E4%B8%8B%E8%BD%BD%E5%99%A8-ip-%E5%9C%B0%E5%9D%80%E6%80%8E%E4%B9%88%E5%A1%AB127001-%E4%B8%8D%E7%AE%A1%E7%94%A8) 进行解决
+
+### 原因2：PBH 容器未自动加入 Bridge 网络组
+
+此情况仅在少部分设备上出现，部分设备可能需要手动加入 bridge 网络组：
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/e0c6e5b0-13d0-4f65-94d0-823146a0a111)
