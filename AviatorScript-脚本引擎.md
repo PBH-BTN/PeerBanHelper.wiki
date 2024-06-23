@@ -46,3 +46,22 @@ PBH 的 AviatorScript 拥有完整编程能力，您可以自由使用提供的�
     # 所有的脚本文件默认放置在 data/scripts 目录内，您也可以修改已有的、或者新建新的脚本文件
     # 是否启用
 ```
+
+
+## 脚本格式
+
+一个有效的 AviatorScript 必须放置在 `data/scripts` 目录下才会被加载，文件不能是隐藏的（类Unix系统下，文件名不能以 `.` 开头，Windows 下，不能勾选隐藏文件属性）。文件必须以 `.av` 文件扩展名结尾，任何其它扩展名都不会被加载。
+
+一个有效的 PBH AviatorScript 需要有以下内容被放置在开头（尽管不放置也可以，但强烈推荐放置，未来不排除阻止加载无描述头部的用户脚本）：
+
+```AviatorScript 
+## @NAME PeerID/ClientName 伪装检查
+## @AUTHOR PBH-BTN Community
+## @CACHEABLE true
+```
+
+**字段示意：**
+
+* `@NAME` 脚本名称
+* `@AUTHOR` 脚本作者
+* `@CACHEABLE` 结果是否对相同 Peer 可缓存，如果你的脚本需要对一个 Peer 持续进行检查（而非只检查一次），则需要将其设置为 false。
