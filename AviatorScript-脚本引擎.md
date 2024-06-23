@@ -1,6 +1,6 @@
 从 PeerBanHelper v4.1.0 开始，PBH 提供了 AviatorScript 脚本引擎。您可以创建 [AviatorScript](https://www.yuque.com/boyan-avfmj/aviatorscript) 脚本，并放置在 `data/scripts` 目录下，PBH 就会自动加载它。
 
-PBH 的 AviatorScript 拥有完整编程能力，您可以自由使用提供的各类变量和方法，或者通过反射等方式调用 PBH 内部函数，达到您想要的效果。
+PBH 的 AviatorScript 拥有完整编程能力，您可以自由使用提供的各类变量和方法，或者通过反射等方式调用 PBH 内部函数，达到您想要的效果。[查看示例脚本](https://github.com/PBH-BTN/PeerBanHelper/tree/master/src/main/resources/scripts)
 
 ```yaml
   # 规则引擎，支持 AviatorScript 语言
