@@ -18,14 +18,17 @@ Docker 部署是 PeerBanHelper 推荐的部署方式。使用 PBH 提供的示�
 version: "3.9"
 services:
   peerbanhelper:
-    image: "填写你刚刚获取的镜像标签"
+    image: "ghostchu/peerbanhelper:<最新版本号>"
     restart: unless-stopped
     container_name: "peerbanhelper"
     volumes:
       - ./:/app/data
-      - /etc/timezone:/etc/timezone:ro
     ports:
       - "9898:9898"
+    environment:
+      - PUID=0
+      - PGID=0
+      - TZ=UTC
 ```
 
 保存退出，执行命令 `sudo docker-compose up` 即可。WebUI 端口将在 9898 开放。
