@@ -27,14 +27,17 @@
 version: "3.9"
 services:
   peerbanhelper:
-    image: "填写你刚刚获取的镜像标签"
+    image: "ghostchu/peerbanhelper:<最新版本号>"
     restart: unless-stopped
     container_name: "peerbanhelper"
     volumes:
       - ./:/app/data
-      - /etc/timezone:/etc/timezone:ro
     ports:
       - "9898:9898"
+    environment:
+      - PUID=0
+      - PGID=0
+      - TZ=UTC
 ```
 
 然后粘贴到编辑框中（图中仅为示例参考）
