@@ -81,6 +81,6 @@ btn:
 * submit 根据喜好更改，`true` 会向 BTN 网络提交 PBH 收集的数据，`false` 则仅只读接收规则
 * app_id 填写刚刚获取的 AppID
 * app_secret 填写刚刚获取的 AppSecret
-* config-url 请填写 `https://btn-dev-v2.ghostchu-services.top/ping/config`
+* config-url 请填写 `https://btn-prod.ghostchu-services.top/ping/config`
 
 保存重启 PBH，如果一切顺利，控制台将打印成功连接到 BTN 服务器的提示。如果连接失败，请考虑为 PBH 配置代理。
