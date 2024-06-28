@@ -40,3 +40,47 @@ BTN 网络，全称 BitTorrent Threat Network（BT威胁网络），它互联起
 ## 隐私安全
 
 请永远记住——只使用您信任的 BTN 实例。
+
+## 连接到 PeerBanHelper Official BTN Network
+
+PBH 有一个官方的 BTN 实现，尽管它目前只用于提供规则和收集 Peers 数据。没有更多高级功能。
+
+### 注册 PBH BTN 并获取 Token
+
+浏览器打开 [PBH-BTN](https://btn-prod.ghostchu-services.top/)，您将会自动跳转到 Github 授权，授权后，账号会自动创建并自动登录。  
+点击 *创建 Token* 链接，并填写备注信息，即可创建和获取一对 Id 和 Secret。我们建议为每个 PBH 实例都单独创建一对凭据。
+
+### 配置 PBH 连接到 BTN 网络
+
+打开 PBH 的 config.yml 文件，找到下面的部分：
+
+```yaml
+# BitTorrent Threat Network 威胁防护网络（测试版）
+btn:
+  # 启用 BTN 模块
+  # 启用后，才可以使用由 BTN 提供的云规则功能
+  enabled: false
+  # 启用数据提交（匿名）
+  # BTN 网络基于所有启用此功能的用户提交的数据，对 Peers 进行可信度验证
+  # 通过启用此选项，您也会加入 BTN 网络并提交您的 Torrent 上的活动
+  # 以下信息将被发送到 BTN 实例；
+  # 您的 Torrent 列表（包括：Torrent 种子摘要的二次不可逆哈希和 Torrent 大小）
+  # 连接到您的 Torrent 的所有 Peers （包括：IP地址、端口号、PeerID、UserAgent（ClientName），Peer协议，Peer总下载量，Peer总上传量，Peer瞬时上传速度，Peer瞬时下载速度，Peer下载进度，以及您的下载器名称）
+  submit: true
+  # 部分 BTN 实例可能要求您登录验证以确认您的身份或下发不同的配置文件。如果是这样的话，您需要在下面输入凭据信息
+  # 如果 BTN 实例未要求您登录验证，则通常不需要填写
+  app-id: ''
+  app-secret: ''
+  # 填写实例 URL，您需要自行寻找一个 BTN 实例服务器
+  config-url: ''
+```
+
+按照如下修改：
+
+* enabled 改为 `true` 启用 BTN 功能
+* submit 根据喜好更改，`true` 会向 BTN 网络提交 PBH 收集的数据，`false` 则仅只读接收规则
+* app_id 填写刚刚获取的 AppID
+* app_secret 填写刚刚获取的 AppSecret
+* config-url 请填写 `https://btn-dev-v2.ghostchu-services.top/ping/config`
+
+保存重启 PBH，如果一切顺利，控制台将打印成功连接到 BTN 服务器的提示。如果连接失败，请考虑为 PBH 配置代理。
