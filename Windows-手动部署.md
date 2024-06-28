@@ -1,4 +1,15 @@
-## 使用懒人包部署
+## 使用安装程序安装
+
+首先访问 [PBH最新版版本发布页](https://github.com/PBH-BTN/PeerBanHelper/releases/latest)，向下滚动，找到如图所示的 Windows 安装程序，并下载运行。
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/81d905c6-3af8-423b-ac2a-93af2e373163)
+
+下载双击运行，跟随向导一路下一步安装即可。
+
+![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/e8840ec1-7e5f-45f3-b8bf-e79904958121)
+
+
+## 使用懒人包部署绿色便携版
 
 首先访问 [PBH最新版版本发布页](https://github.com/PBH-BTN/PeerBanHelper/releases/latest)，向下滚动，找到如图所示的 Windows 程序包，并下载解压缩。
 
