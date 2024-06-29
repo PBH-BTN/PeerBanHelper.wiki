@@ -1,3 +1,5 @@
+请注意：我们更推荐您使用 [Docker部署](https://github.com/PBH-BTN/PeerBanHelper/wiki/Docker-%E9%83%A8%E7%BD%B2)
+
 ## Debian/Ubuntu/Kali Linux
 
 使用 apt 工具安装 OpenJDK 21 或更高版本：
@@ -32,4 +34,4 @@ java -jar -Xmx256M -XX:+UseG1GC -XX:+UseStringDeduplication -XX:+ShrinkHeapInSte
 java -jar -Xmx256M -XX:+UseG1GC -XX:+UseStringDeduplication -XX:+ShrinkHeapInSteps -jar 替换这段文字为JAR文件的文件名 nogui
 ```
 
-即可启动 PBH。如需后台/开机运行，请自行配置 systemd 系统服务。
+即可启动 PBH。如需后台/开机运行，请自行[配置 systemd 系统服务](https://github.com/PBH-BTN/PeerBanHelper/issues/179#issuecomment-2198225784)。
