@@ -1,4 +1,5 @@
-PeerBanHelper 除了可以调用 WebAPI 从下载器上屏蔽 Peers 以外，也可以执行外部系统命令。
+PeerBanHelper 除了可以调用 WebAPI 从下载器上屏蔽 Peers 以外，也可以执行外部系统命令。  
+外部命令执行器只能简单的执行命令，如果您还需要对数据进行处理再执行（甚至是网络请求等），请使用 [AviatorScript脚本引擎](https://github.com/PBH-BTN/PeerBanHelper/wiki/AviatorScript-%E8%84%9A%E6%9C%AC%E5%BC%95%E6%93%8E)  
 
 外部命令执行器能够在发生以下事件的时候，执行外部系统命令：
 
@@ -11,6 +12,7 @@ PeerBanHelper 除了可以调用 WebAPI 从下载器上屏蔽 Peers 以外，也
 
 > [!NOTE]
 > 不建议在自己日常使用的设备上使用外部命令执行器操作 ipset 或系统防火墙。这是因为恶意吸血者有时会使用 CloudFlare Warp VPN服务代理它们的流量。然而，这会导致 PeerBanHelper 封禁 CloudFlare 的 IP 地址，从而引发部分网站无法访问的问题。  
+
 
 ```yaml
 # 封禁列表处理
