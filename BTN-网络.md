@@ -41,7 +41,7 @@ BTN 网络，全称 BitTorrent Threat Network（BT威胁网络），它互联起
 
 请永远记住——只使用您信任的 BTN 实例。
 
-## 连接到 PeerBanHelper Official BTN Network
+## 连接到 PeerBanHelper Official BTN
 
 PBH 有一个官方的 BTN 实现，尽管它目前只用于提供规则和收集 Peers 数据。没有更多高级功能。
 
