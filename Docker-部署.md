@@ -39,7 +39,7 @@ services:
 执行命令：
 
 ```shell
-sudo docker run -d --name peerbanhelper -p 9898:9898 -v ${PWD}/:/app/data/ 将此段文字替换为你刚刚获取的镜像标签
+sudo docker run -d --name peerbanhelper --stop-timeout -p 9898:9898 -v ${PWD}/:/app/data/ 将此段文字替换为你刚刚获取的镜像标签
 ```
 
 WebUI 端口将在 9898 开放。
