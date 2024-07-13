@@ -1,8 +1,6 @@
 PeerBanHelper 在安装 GeoLite2 数据库后，将能够显示 Peers 的 IP 地址归属地，ASN 和 AS 组织信息。便于您快速查看 IP 地址的信息。  
 同时，您也能够根据 IP 地理信息和 ASN 号对 Peers 进行封禁。
 
-![image](https://github.com/PBH-BTN/PeerBanHelper/assets/30802565/2a9873a2-a050-48ba-a394-091484cfc08c)
-
 ## 注册 Maxmind 账号
 
 由于 Maxmind 的用户协议要求，我们不能在 PBH 中自带 GeoLite2 数据库文件，因此您必须手动注册和下载。  
