@@ -40,6 +40,7 @@ PBH 的 AviatorScript 拥有完整编程能力，您可以自由使用提供的�
     # 每个规则必须提供一个返回值，PBH 会根据您提供的返回值，决定此 Peer 是否封禁。支持的返回值如下：
     #   Boolean: [false=不采取任何操作, true=封禁Peer]
     #   Integer: [0=不采取任何操作,1=封禁Peer,2=跳过其它用户规则]
+    #   String:  [以指定理由封禁；如果是以@开头，则是以指定理由跳过其它用户规则]
     #   com.ghostchu.peerbanhelper.module.PeerAction: [NO_ACTION, BAN, SKIP]
     #   com.ghostchu.peerbanhelper.module.BanResult
     #
