@@ -60,6 +60,7 @@ PBH 的 AviatorScript 拥有完整编程能力，您可以自由使用提供的�
 ## @AUTHOR PBH-BTN Community
 ## @CACHEABLE true
 ## @VERSION 1.0
+## @THREADSAFE true
 ```
 
 **字段示意：**
@@ -68,3 +69,4 @@ PBH 的 AviatorScript 拥有完整编程能力，您可以自由使用提供的�
 * `@AUTHOR` 脚本作者
 * `@CACHEABLE` 结果是否对相同 Peer 可缓存，如果你的脚本需要对一个 Peer 持续进行检查（而非只检查一次），则需要将其设置为 false。
 * `@VERSION` 版本号
+* `@THREADSAFE` 是否是线程安全的脚本
