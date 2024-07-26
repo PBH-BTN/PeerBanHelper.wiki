@@ -37,6 +37,11 @@ BTN 网络，全称 BitTorrent Threat Network（BT威胁网络），它互联起
   * Peer Flags
 * PBH 当前的封禁列表
 
+## 我们如何使用这些数据
+
+* 我们会每隔一段时间对数据库中近期的数据进行统计聚合分析，并整理出规则，更新在 [PBH-BTN/BTN-Collected-Rules](https://github.com/PBH-BTN/BTN-Collected-Rules) 上。部分紧急更新的规则还会立刻通过 BTN 服务推送到兼容客户端上
+* 我们还会根据近期的数据和过去的数据，分析恶意 Peers 的变化
+
 ## 隐私安全
 
 请永远记住——只使用您信任的 BTN 实例。
