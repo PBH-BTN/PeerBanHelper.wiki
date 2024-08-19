@@ -30,3 +30,7 @@ server:
 自 v6.0.1 开始，您可以在这里查看完整的 API 文档：
 
 https://peerbanhelper.apifox.cn
+
+通过名称旁边的折叠菜单可以切换版本号。
+
+![image](https://github.com/user-attachments/assets/039dc227-d707-4e15-9d97-1f9fb3743d6c)
